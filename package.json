@@ -19,7 +19,7 @@
     "oxlint": "1.95.0",
     "typescript": "7.0.2",
     "vite": "8.4.0",
-    "wrangler": "4.168.0"
+    "wrangler": "4.169.0"
   },
   "packageManager": "pnpm@12.24.0"
 }
