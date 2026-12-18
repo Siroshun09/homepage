@@ -14,12 +14,12 @@
     "lint:ci": "oxlint --deny-warnings"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "typescript": "7.0.2",
     "vite": "8.4.2",
-    "wrangler": "4.172.1"
+    "wrangler": "4.173.1"
   },
-  "packageManager": "pnpm@12.28.0"
+  "packageManager": "pnpm@12.29.0"
 }
